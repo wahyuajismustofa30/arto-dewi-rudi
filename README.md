@@ -1,1 +1,0 @@
-# arto-dewi-rudi
